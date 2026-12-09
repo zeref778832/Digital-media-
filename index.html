@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<script>try{var t=localStorage.getItem("theme2")||"light";document.documentElement.dataset.theme=t;}catch(e){}</script>
+<title>صفقة — سوقك الرقمي الموثوق</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" type="image/png" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div id="app">
+  <header class="hdr">
+    <div class="brand">
+      <img class="lg lgl" src="/logo-light.png" alt="صفقة"><img class="lg lgd" src="/logo-dark.png" alt="صفقة">
+      <div><b>صفقة</b><small id="hsub">سوقك الرقمي الموثوق</small></div>
+    </div>
+    <div class="hbtns">
+      <a class="ib" data-act="theme" title="تغيير المظهر" id="themeBtn"></a>
+      <a class="ib ai" data-act="assistant" title="المساعد">
+        <svg class="i" viewBox="0 0 24 24"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>
+      </a>
+      <a class="ib" href="#/messages" title="الرسائل"><svg class="i" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><i class="dot hide" id="dotN"></i></a>
+      <a class="ib" href="#/account" title="حسابي"><svg class="i" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></a>
+    </div>
+  </header>
+  <main id="main"><div class="empty">جاري التحميل…</div></main>
+  <a class="fab" data-act="assistant"><span class="av"><img src="/ai.png" alt="صفقة"></span><span><b>صفقة</b><small>مساعدك الذكي</small></span></a>
+  <nav class="nav" id="nav"></nav>
+</div>
+<script src="/core.js"></script>
+<script src="/customer.js"></script>
+<script src="/vendor.js"></script>
+<script src="/admin.js"></script>
+<script src="/safqa.js"></script>
+<script src="/boot.js"></script>
+</body>
+</html>
